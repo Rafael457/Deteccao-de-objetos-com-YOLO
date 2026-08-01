@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>YOLO Screen Detector</title>
+</head>
+
+<body>
+
+    <h1>Detector YOLO - Captura de Tela</h1>
+
+    <button id="startCapture">
+        Capturar tela
+    </button>
+
+    <button id="captureFrame">
+        Capturar frame
+    </button>
+
+    <br><br>
+
+    <video 
+        id="screenVideo"
+        autoplay
+        playsinline>
+    </video>
+
+    <canvas
+        id="captureCanvas"
+        >
+    </canvas>
+
+    <canvas
+        id="drawCanvas"
+        >
+    </canvas>
+
+    <script type="module" src="/main.js"></script>
+
+</body>
+</html>
