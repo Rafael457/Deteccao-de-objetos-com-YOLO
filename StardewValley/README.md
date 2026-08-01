@@ -1,7 +1,12 @@
-# Projeto de Detecção de Objetos com YOLO no Navegador
+# Situação atual
 
-Este projeto tem como objetivo aplicar os conhecimentos adquiridos durante o curso de pós-graduação em Engenharia Aplicada de IA em um cenário prático e relevante. A proposta central é implementar uma solução de detecção de objetos utilizando o modelo YOLO, com o objetivo de identificar elementos em frames de vídeo diretamente no navegador.
+## Hoje o modelo já é capaz de
 
-A implementação utiliza tecnologias modernas e voltadas ao desenvolvimento de aplicações inteligentes, com destaque para o uso do TensorFlow como base para o processamento e execução do modelo. O projeto representa uma aplicação concreta dos conceitos aprendidos ao longo do curso, demonstrando como técnicas de visão computacional podem ser integradas em soluções web interativas e acessíveis.
+- requisição captura de tela
+- fazer a captura de um frame na tela
+- identificar os objetos no frame
 
-Essa iniciativa é um exemplo de como a IA pode ser aplicada em tempo real, permitindo a análise de vídeos e a identificação de objetos de forma automatizada, contribuindo para a compreensão prática do uso de modelos de deep learning em ambientes reais.
+## Futuramente
+
+- Pretendo treinar um modelo para identificar os objetos do jogo stardew valley
+- aplicar isso em interações do jogo, como tomada de decisão de combate e pesca
